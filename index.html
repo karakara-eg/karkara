@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="كركرة - دليلك لفهم زيوت المحركات وسوائل تبريد السيارات ومواصفات الصيانة.">
+<title>كركرة | دليلك لزيوت وسوائل السيارات</title>
+<style>
+:root{--bg:#0b0d0f;--panel:#15191d;--panel2:#1d2328;--orange:#ff7a18;--gold:#ffb04a;--text:#f5f3ef;--muted:#aeb5ba;--line:#30383e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0d0feF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:23px;color:var(--gold)}.brand img{width:48px;height:48px;object-fit:cover;border-radius:12px;border:1px solid #5d351c}
+.links{display:flex;gap:22px;flex-wrap:wrap;color:#d8dcdf;font-size:14px}.links a:hover{color:var(--gold)}.lang-btn{background:#21170f;color:var(--gold);border:1px solid var(--orange);border-radius:7px;padding:5px 11px;font-weight:bold;cursor:pointer;font:inherit}
+.hero{padding:70px 0 55px;background:radial-gradient(ellipse at 50% 0%,#71350f55,transparent 58%),linear-gradient(180deg,#101316,#0b0d0f)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:.5px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.25;margin:12px 0}.hero h1 span{color:var(--orange)}.hero p{color:var(--muted);font-size:18px;max-width:620px}.hero-logo{width:min(100%,390px);display:block;margin:auto;border-radius:24px;box-shadow:0 0 55px #ff741b35;border:1px solid #4c2d1b}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--orange),var(--gold));color:#16100a;font-weight:900;padding:12px 22px;border-radius:9px;margin:12px 0 0}.btn.outline{background:transparent;color:var(--gold);border:1px solid var(--orange);margin-right:8px}
+section{padding:58px 0}.section-head{margin-bottom:25px}.section-head h2{font-size:30px;margin:0 0 6px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}.card:hover{transform:translateY(-4px);border-color:#a65320}.symbol{width:52px;height:52px;border-radius:13px;background:#ff7a181c;color:var(--gold);display:grid;place-items:center;font-size:25px;margin-bottom:12px}.card h3{margin:4px 0 8px;font-size:20px}.card p{color:var(--muted);margin:0 0 12px}.more{color:var(--gold);font-weight:bold}
+.info{background:linear-gradient(135deg,#171c20,#101315);border-block:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:20px;border-right:3px solid var(--orange);background:#ffffff06;border-radius:10px}.step b{display:block;color:var(--gold);font-size:18px}
+.products .card{display:flex;flex-direction:column}.tag{font-size:12px;color:var(--gold);border:1px solid #75401e;border-radius:20px;padding:2px 10px;display:inline-block;width:max-content}.product-placeholder{height:125px;border-radius:11px;background:linear-gradient(135deg,#252b30,#111518);display:grid;place-items:center;color:#7f898f;font-size:38px;margin:14px 0}.small{font-size:13px;color:var(--muted)}
+.notice{border:1px solid #6b451e;background:#ff9a1a12;padding:18px;border-radius:12px;color:#e7d7c4}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero-logo{width:min(75%,300px)}.grid,.steps{grid-template-columns:1fr}.links{gap:10px;font-size:12px}.brand{font-size:19px}.brand img{width:40px;height:40px}nav{align-items:flex-start}.hero{padding:45px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#"><img src="karkara-logo.jpg" alt="شعار كركرة"> KARKARA كركرة</a>
+<div class="links"><a href="#about" data-ar="عن كركرة" data-en="About Karkara">عن كركرة</a><a href="#guides" data-ar="دليل السوائل" data-en="Fluid Guides">دليل السوائل</a><a href="#products" data-ar="تصنيفات المنتجات" data-en="Product Categories">تصنيفات المنتجات</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a><button class="lang-btn" id="langToggle" type="button" aria-label="Switch language">English</button></div>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow" id="eyebrow">AUTOMOTIVE FLUIDS • KNOWLEDGE • GUIDES</div>
+<h1 id="heroTitle">افهم عربيتك…<br><span>واختار بوعي</span></h1>
+<p id="heroText">كركرة دليلك المبسّط لفهم زيوت المحركات، درجات اللزوجة، سوائل التبريد ومواصفات العناية بالسيارة.</p>
+<a class="btn" id="heroBtn1" href="#guides">اكتشف دليل السوائل</a><a class="btn outline" id="heroBtn2" href="#products">تصفح التصنيفات</a></div>
+<img class="hero-logo" src="karkara-logo.jpg" alt="لوجو كركرة النيون">
+</div></section>
+
+<section id="about"><div class="wrap">
+<div class="section-head"><h2 id="aboutTitle">أهلاً بيك في كركرة</h2><p id="aboutSub">معلومة واضحة تساعدك تفهم المواصفات قبل ما تختار.</p></div>
+<div class="notice">المحتوى هنا للتوعية العامة. مواصفات الزيت وسائل التبريد المناسبة بتختلف حسب السيارة والمحرك وسنة الصنع؛ ارجع دائمًا إلى كتالوج سيارتك أو مركز خدمة موثوق قبل اتخاذ قرار الصيانة.</div>
+</div></section>
+
+<section id="guides"><div class="wrap">
+<div class="section-head"><h2 id="guidesTitle">دليل السوائل</h2><p id="guidesSub">ابدأ من الأساسيات واتعرّف على أهم المصطلحات.</p></div>
+<div class="grid">
+<article class="card"><div class="symbol">🛢</div><h3>زيوت المحركات</h3><p>ما معنى 5W-30 و10W-40؟ وما الفرق بين درجة اللزوجة وتصنيف الأداء؟</p><a class="more" href="#viscosity">اعرف أساسيات اللزوجة ←</a></article>
+<article class="card"><div class="symbol">❄</div><h3>سوائل التبريد</h3><p>معلومات عامة عن وظيفة سائل التبريد، ومواصفات الاعتماد والتوافق.</p><a class="more" href="#coolant">اعرف عن سوائل التبريد ←</a></article>
+<article class="card"><div class="symbol">📘</div><h3>مصطلحات ومواصفات</h3><p>تعرّف على اختصارات مثل API وACEA وماذا تعني في كتيب السيارة.</p><a class="more" href="#specs">افهم المواصفات ←</a></article>
+</div></div></section>
+
+<section class="info" id="viscosity"><div class="wrap">
+<div class="section-head"><h2 id="viscosityTitle">يعني إيه لزوجة الزيت؟</h2><p id="viscositySub">شرح مبسّط لقراءة درجات اللزوجة متعددة الدرجات.</p></div>
+<div class="steps">
+<div class="step"><b>الرقم قبل W</b>يشير إلى سلوك الزيت في درجات الحرارة المنخفضة وفق اختبارات معيارية.</div>
+<div class="step"><b>حرف W</b>اختصار Winter، ويرتبط بتصنيف أداء الزيت في ظروف البرودة.</div>
+<div class="step"><b>الرقم بعد الشرطة</b>يشير إلى درجة لزوجة الزيت عند حرارة التشغيل وفق الاختبارات القياسية.</div>
+</div><p class="small">لا تختار اللزوجة اعتمادًا على الجو أو رقم شائع فقط؛ اتبع الدرجات والمواصفات المعتمدة لسيارتك.</p>
+</div></section>
+
+<section id="coolant"><div class="wrap"><div class="section-head"><h2 id="coolantTitle">أساسيات سوائل التبريد</h2><p>معلومات مهمة لفهم وظيفة السائل والتوافق.</p></div>
+<div class="grid">
+<div class="card"><h3>وظيفة سائل التبريد</h3><p>يساعد نظام التبريد على تنظيم حرارة المحرك وحماية مكونات النظام من التآكل عند استخدام السائل بالمواصفة الصحيحة.</p></div>
+<div class="card"><h3>المواصفة أهم من اللون</h3><p>لون السائل وحده لا يحدد نوعه أو توافقه. راجع مواصفة الشركة المصنّعة للسيارة.</p></div>
+<div class="card"><h3>تنبيه سلامة</h3><p>لا تفتح غطاء نظام التبريد والمحرك ساخن. اترك الفحص والصيانة لشخص مؤهل.</p></div>
+</div></div></section>
+
+<section id="specs" class="info"><div class="wrap"><div class="section-head"><h2 id="specsTitle">افهم المواصفات</h2><p>مصطلحات قد تقابلها على عبوات الزيوت أو في كتالوج السيارة.</p></div>
+<div class="grid">
+<div class="card"><h3>SAE</h3><p>تصنيف درجات لزوجة زيوت المحركات.</p></div>
+<div class="card"><h3>API</h3><p>تصنيفات لمستويات أداء زيوت المحركات.</p></div>
+<div class="card"><h3>ACEA</h3><p>تصنيفات أوروبية لأداء زيوت المحركات وفق فئات ومتطلبات محددة.</p></div>
+</div></div></section>
+
+<section id="products" class="products"><div class="wrap"><div class="section-head"><h2 id="productsTitle">تصنيفات المنتجات</h2><p>مساحة مخصصة لإضافة المنتجات التي تراجعها وتوصّفها بوضوح.</p></div>
+<div class="grid">
+<div class="card"><span class="tag">زيوت محركات</span><div class="product-placeholder">🛢</div><h3>زيوت المحركات</h3><p>أضف هنا منتجات مع ذكر المواصفات المدعومة والاستخدامات المعتمدة من الشركة.</p><span class="small">مكان رابط المنتج: أضف رابطك المعتمد بعد مراجعة التوافق.</span></div>
+<div class="card"><span class="tag">سوائل تبريد</span><div class="product-placeholder">❄</div><h3>سوائل التبريد</h3><p>أضف معلومات المنتج ومواصفة الشركة المصنّعة والتحذيرات ذات الصلة.</p><span class="small">مكان رابط المنتج: أضف رابطك المعتمد بعد مراجعة التوافق.</span></div>
+<div class="card"><span class="tag">عناية بالسيارة</span><div class="product-placeholder">🚘</div><h3>منتجات العناية بالسيارة</h3><p>قسم قابل للتوسع ليشمل منتجات العناية والتنظيف والإكسسوارات.</p><span class="small">مكان رابط المنتج: أضف رابطك المعتمد.</span></div>
+</div><p class="small">عند إضافة روابط أفلييت، وضّح بجوارها أن الموقع قد يحصل على عمولة من المشتريات المؤهلة، والتزم بمتطلبات برنامج أمازون الخاص بالسوق الذي تشارك فيه.</p>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><h2 id="contactTitle">تابع كركرة</h2><p id="contactSub">تابع صفحتنا على فيسبوك لمزيد من المعلومات والنصائح.</p></div>
+<a class="btn" id="facebookBtn" href="https://www.facebook.com/share/19yhcznbpi/" target="_blank" rel="noopener">صفحة كركرة على فيسبوك</a>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© KARKARA كركرة — جميع الحقوق محفوظة</span><span>محتوى توعوي مستقل، وليس بديلًا عن كتيب السيارة أو نصيحة فني مؤهل.</span></div></footer>
+
+<script>
+const translations = {
+  eyebrow:"AUTOMOTIVE FLUIDS • KNOWLEDGE • GUIDES",
+  heroTitle:"Understand your car…<br><span>Choose with confidence</span>",
+  heroText:"Karkara is your simple guide to engine oils, viscosity grades, coolant fluids and car-care specifications.",
+  heroBtn1:"Explore Fluid Guides", heroBtn2:"Browse Categories",
+  aboutTitle:"Welcome to Karkara", aboutSub:"Clear information to help you understand specifications before making a choice.",
+  guidesTitle:"Fluid Guides", guidesSub:"Start with the basics and learn the most important terms.",
+  viscosityTitle:"What is oil viscosity?", viscositySub:"A simple guide to reading multi-grade viscosity ratings.",
+  coolantTitle:"Coolant Basics", specsTitle:"Understand the Specifications",
+  productsTitle:"Product Categories", contactTitle:"Follow Karkara",
+  contactSub:"Follow our Facebook page for more information and tips.",
+  facebookBtn:"Karkara on Facebook"
+};
+const arabic = {};
+Object.keys(translations).forEach(id => arabic[id] = document.getElementById(id)?.innerHTML || "");
+let currentLang = "ar";
+document.getElementById("langToggle").addEventListener("click", () => {
+  currentLang = currentLang === "ar" ? "en" : "ar";
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+  Object.keys(translations).forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.innerHTML = currentLang === "en" ? translations[id] : arabic[id];
+  });
+  document.querySelectorAll("[data-ar][data-en]").forEach(el => {
+    el.textContent = currentLang === "en" ? el.dataset.en : el.dataset.ar;
+  });
+  document.getElementById("langToggle").textContent = currentLang === "ar" ? "English" : "العربية";
+  document.getElementById("langToggle").setAttribute("aria-label", currentLang === "ar" ? "Switch to English" : "التبديل إلى العربية");
+});
+</script>
+
+</body></html>
