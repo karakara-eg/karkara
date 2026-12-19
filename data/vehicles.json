@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "market": "Egypt",
+  "modelCatalog": [
+    {"make":"Nissan","model":"Sunny","displayNameAr":"نيسان صني"},
+    {"make":"Hyundai","model":"Elantra AD","displayNameAr":"هيونداي إلنترا AD"},
+    {"make":"Chevrolet","model":"Optra","displayNameAr":"شيفروليه أوبترا"},
+    {"make":"MG","model":"ZS","displayNameAr":"إم جي ZS"},
+    {"make":"Kia","model":"Sportage","displayNameAr":"كيا سبورتاج"},
+    {"make":"Toyota","model":"Corolla","displayNameAr":"تويوتا كورولا"},
+    {"make":"Hyundai","model":"Tucson","displayNameAr":"هيونداي توسان"},
+    {"make":"Soueast","model":"S05","displayNameAr":"ساوايست S05"},
+    {"make":"Chery","model":"Arrizo 5","displayNameAr":"شيري أريزو 5"},
+    {"make":"MG","model":"5","displayNameAr":"إم جي 5"},
+    {"make":"Chery","model":"Tiggo 7","displayNameAr":"شيري تيجو 7"},
+    {"make":"Hyundai","model":"Accent RB","displayNameAr":"هيونداي أكسنت RB"},
+    {"make":"Renault","model":"Taliant","displayNameAr":"رينو تالينت"}
+  ],
+  "vehicles": []
+}
