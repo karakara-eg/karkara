@@ -17,5 +17,20 @@
     {"make":"Hyundai","model":"Accent RB","displayNameAr":"هيونداي أكسنت RB"},
     {"make":"Renault","model":"Taliant","displayNameAr":"رينو تالينت"}
   ],
-  "vehicles": []
+  "vehicles": [
+  {
+    "market": "Egypt",
+    "make": "Nissan",
+    "model": "Sunny",
+    "year": 2020,
+    "engine": "1.5L Petrol",
+    "engineCode": "HR15DE",
+    "status": "review",
+    "oil": {},
+    "coolant": {},
+    "source": {
+      "title": "Pending verification against Egypt-market specifications"
+    }
+  }
+  ]
 }
